@@ -10,12 +10,8 @@ Start a Lizard session using the toolbar button or the Ctrl+Shift+L shortcut. Th
 
 <div align="center">
 <img src="https://addons.cdn.mozilla.net/user-media/previews/full/195/195548.png" width="400">
-
-***
-
+<br/><br/>
 <img src="https://addons.cdn.mozilla.net/user-media/previews/full/195/195580.png" width="400">
-
-***
-
+<br/><br/>
 <img src="https://addons.cdn.mozilla.net/user-media/previews/full/195/195831.png" width="400">
 </div>
