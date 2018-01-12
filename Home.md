@@ -1,4 +1,4 @@
-Welcome to the Lizard wiki!
+# Lizard
 
 Select and remove annoying or unnecessary elements from a page. Great for printing and readability.
 
@@ -7,3 +7,4 @@ Quickly removing annoying or unnecessary elements from a page is pretty much the
 Pretty similar to the 'Aardvark' and 'Element Hiding Helper for Adblock Plus' extensions.
 
 Start a Lizard session using the toolbar button or the Ctrl+Shift+L shortcut. The help box that will popup will provide you with all the information you'll need. It can also redirect you to the Options page (bottom link) for some tinkering.
+
