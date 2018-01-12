@@ -1,4 +1,5 @@
 # Lizard
+### Firefox Web Extension. 
 
 Select and remove annoying or unnecessary elements from a page. Great for printing and readability.
 
