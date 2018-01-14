@@ -1,1 +1,1 @@
-<div align="center">Lizard - A Firefox Web Extension.</div>
+<div align="center" style="font-size:10px;">Lizard - A Firefox Web Extension.</div>
