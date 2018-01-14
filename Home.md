@@ -16,3 +16,4 @@ Start a Lizard session using the toolbar button or the Ctrl+Shift+L shortcut. Th
 <br/><br/>
 <img src="https://addons.cdn.mozilla.net/user-media/previews/full/195/195831.png" width="400">
 </div>
+![](https://github.com/arielgee/Lizard/blob/master/icons/lizard-wtf-48.png?raw=true)
